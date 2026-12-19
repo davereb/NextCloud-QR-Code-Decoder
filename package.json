@@ -1,0 +1,25 @@
+{
+  "name": "qrdecoder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nextcloud app: decode QR codes in images on your own server",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=iife --target=es2022 --outfile=js/qrdecoder-main.js",
+    "watch": "esbuild src/main.js --bundle --format=iife --target=es2022 --outfile=js/qrdecoder-main.js --watch",
+    "package": "npm run build && node scripts/package.mjs"
+  },
+  "dependencies": {
+    "@nextcloud/axios": "^2.5.1",
+    "@nextcloud/files": "^4.0.0",
+    "@nextcloud/l10n": "^3.2.0",
+    "@nextcloud/router": "^3.0.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
