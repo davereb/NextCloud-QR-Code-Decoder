@@ -25,6 +25,6 @@ Decoding happens entirely on your Nextcloud server with [ZBar](https://github.co
     <dependencies>
         <php min-version="8.1"/>
         <command os="linux">zbarimg</command>
-        <nextcloud min-version="33" max-version="34"/>
+        <nextcloud min-version="33" max-version="35"/>
     </dependencies>
 </info>
