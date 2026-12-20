@@ -50,7 +50,7 @@ class DecodeController extends Controller {
 		}
 
 		try {
-			$codes = $this->decoder->decode($node);
+			$result = $this->decoder->decode($node);
 		} catch (DecodeException $e) {
 			return new JSONResponse(['error' => $e->getMessage()], $e->getStatus());
 		} catch (\Throwable $e) {
@@ -58,6 +58,6 @@ class DecodeController extends Controller {
 			return new JSONResponse(['error' => $this->l10n->t('Decoding failed')], Http::STATUS_INTERNAL_SERVER_ERROR);
 		}
 
-		return new JSONResponse(['codes' => $codes]);
+		return new JSONResponse($result);
 	}
 }
