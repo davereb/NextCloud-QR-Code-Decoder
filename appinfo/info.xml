@@ -18,7 +18,7 @@ Decoding happens entirely on your Nextcloud server. The image and the decoded da
 
 SVG images are never decoded, for security.
 ]]></description>
-    <version>0.2.0</version>
+    <version>0.2.1</version>
     <licence>agpl</licence>
     <author homepage="https://github.com/davereb">davereb</author>
     <namespace>QRDecoder</namespace>

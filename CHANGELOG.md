@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- App icon
+
 ## 0.2.0
 
 - Built-in PHP decoder (bundled chillerlan/php-qrcode, a ZXing port): the app now works without installing anything on the server

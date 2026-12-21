@@ -5,3 +5,5 @@ js/
 *.csr
 release/
 *.sig
+*.log
+qrdecoder.crt
