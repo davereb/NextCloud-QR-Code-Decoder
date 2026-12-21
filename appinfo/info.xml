@@ -26,6 +26,7 @@ SVG images are never decoded, for security.
     <category>tools</category>
     <bugs>https://github.com/davereb/NextCloud-QR-Code-Decoder/issues</bugs>
     <repository type="git">https://github.com/davereb/NextCloud-QR-Code-Decoder.git</repository>
+    <screenshot>https://raw.githubusercontent.com/davereb/NextCloud-QR-Code-Decoder/main/screenshots/sidebar.png</screenshot>
     <dependencies>
         <php min-version="8.2"/>
         <lib>gd</lib>

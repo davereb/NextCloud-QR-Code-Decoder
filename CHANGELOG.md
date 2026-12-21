@@ -3,6 +3,7 @@
 ## 0.2.1
 
 - App icon
+- Screenshot for the app store
 
 ## 0.2.0
 
